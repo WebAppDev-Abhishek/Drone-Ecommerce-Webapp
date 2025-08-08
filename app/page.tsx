@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <div>
       <h1>homepage</h1>
-      <Button variant="outline">Button</Button>
+      <Button>Button</Button>
     </div>
   );
 
