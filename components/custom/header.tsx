@@ -7,7 +7,7 @@ import { Button } from '../ui/button'
 const Header = () => {
   return (
     <header className='bg-white'>
-      <nav className="containr py-5 flex items-center justify-between">
+      <nav className="flex items-center container py-2.5 mx-auto px-4 justify-between">
         <div className='flex items-center space-x-4'>
          <h1>Drone</h1>
           <Select>
