@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import Image from 'next/image';
 
 
@@ -22,6 +23,19 @@ export default function Home() {
         <div>
         <Image alt="D1" src={"/d1.png"} width={600} height={600} />
         </div>
+      </div>
+    </section>
+
+    <section>
+      <div className="container py-12 mx-auto px-4">
+        <Tabs defaultValue="drone" className="w-[400px]">
+         <TabsList>
+          <TabsTrigger value="Drones" className="text-md">Drones</TabsTrigger>
+          <TabsTrigger value="Accessories" className="text-md">Accessories</TabsTrigger>
+          </TabsList>
+          <TabsContent value="Drones">Drone list</TabsContent>
+          <TabsContent value="Accessories">Accessories list</TabsContent>
+        </Tabs>
       </div>
     </section>
     </>
