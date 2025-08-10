@@ -1,3 +1,8 @@
+A modern drone web app, built with Next.js, leverages Shadcn UI for a polished, accessible interface. It uses Lucide React for crisp, customizable icons, offering real-time drone data visualization, flight planning, and seamless user interaction in a single, performant application.
+
+<img width="1122" height="1055" alt="screencapture-localhost-3000-2025-08-10-16_25_41" src="https://github.com/user-attachments/assets/b699895d-d775-4993-abb5-58f7a7eb854c" />
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
